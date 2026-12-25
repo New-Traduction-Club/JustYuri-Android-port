@@ -1,10 +1,22 @@
 {
   "packages": [
     {
-      "version": "V1.10.4-r1.0.0",
+      "version": "[LATEST] v1.10.4 - English & Spanish support",
+      "download_url": "https://github.com/New-Traduction-Club/JustYuri-Unofficial-Android-Support/releases/download/V1.10.4-r1.1.0/justyuri-1.10.4-android-r1.1.0.zip",
+      "sha256": "11b36ca45f2d75eced6081e775d526f3dcd25f8ad03c464f8de0ef9041b54a0d",
+      "min_app_version": 3
+    },
+    {
+      "version": "--------------------------------------------------------------------",
+      "download_url": "https://files.traduction-club.live/dummy.zip",
+      "sha256": "cbb11873cc3b865902e5eaf07272191307f43bf4d34012b72bb5c38019f6cf98",
+      "min_app_version": 3
+    },
+    {
+      "version": "OLD | V1.10.4-r1.0.0",
       "download_url": "https://github.com/New-Traduction-Club/JustYuri-Unofficial-Android-Support/releases/download/V1.10.4-r1.0.0/justyuri-1.10.4-android-r1.0.0.zip",
       "sha256": "edf00e90a227b89b0b5a5fddb4482848155006ea067177baf533012597a724fa",
       "min_app_version": 3
-    }
+    },
   ]
 }
